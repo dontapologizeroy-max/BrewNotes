@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "BrewNotes",
+    "slug": "brewnotes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.brewnotes.app",
+      "versionCode": 1
+    }
+  }
+}
